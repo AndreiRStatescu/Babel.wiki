@@ -13,10 +13,7 @@ Există două leduri pe partea de sus a robotului. Să facem un mic joc de lumin
 ## Aplicația 2 - teleghidare
 
 Să putem da robotului comenzi de pe laptop:
-- de pe o tastă să se miște în față
-- de pe o tastă să se miște în spate
-- de pe o tastă să se miște în dreapta
-- de pe o tastă să se miște în stânga
-- de pe o tastă să pună frână
+- de pe unele taste să se miște în față, spate, stânga, dreapta
+- de pe alte taste să se aprindă anumite leduri
 - etc
  
