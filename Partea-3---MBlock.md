@@ -1,6 +1,6 @@
 ## MBlock
 
-MBlock este soft pentru programat roboți din gama MakeBlock. Seamănă cu Scratch și are tot ce are și Scratch dar si ceva în plus, pentru lucru partea de roboți. 
+MBlock este soft pentru programat roboți din gama MakeBlock. Seamănă cu Scratch și are tot ce are și Scratch dar si ceva în plus, pentru partea de lucru cu roboți. 
 
 Downloadăm de aici mBlock 3: https://www.mblock.cc/en-us/download/
 
