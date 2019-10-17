@@ -1,6 +1,6 @@
 ## GitHub
 
-Pentru a lucra cu GitHub, avem nevoie sa ne instalam 
+Pentru a lucra cu GitHub, avem nevoie să ne instalăm: 
 - Git: https://www.git-scm.com/
 - GitHub Desktop: https://desktop.github.com/
 
